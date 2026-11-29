@@ -29,8 +29,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://codeberg.org/petsoi/scribble/archive/v1.15.0.tar.gz",
-                    "sha256": "2931407bb8680fb59c100cac3c0118d19934c3061c50c81b510b6afa58c6ce37"
+                    "url": "https://codeberg.org/petsoi/scribble/archive/v1.16.0.tar.gz",
+                    "sha256": "cd5317c402dfdea6e4442b9de1ff8a72bc9b3beda44b4d1822d9099cf66a11dc"
                 },
                 "cargo-sources.json",
                 {
