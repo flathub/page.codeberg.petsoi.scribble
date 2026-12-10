@@ -30,7 +30,7 @@
                 {
                     "type": "archive",
                     "url": "https://codeberg.org/petsoi/scribble/archive/v1.17.0.tar.gz",
-                    "sha256": "b99bc43c8bf3ebd05951fe11a94629070816d24c9778e8c0e816be3f1b57c352"
+                    "sha256": "878d1964d6493766984e316a2028719de979df45953139e3030a2270be87183e"
                 },
                 "cargo-sources.json",
                 {
