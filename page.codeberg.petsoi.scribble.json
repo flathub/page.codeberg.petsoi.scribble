@@ -14,6 +14,7 @@
         "--socket=wayland",
         "--socket=pulseaudio",
         "--device=dri",
+        "--device=all",
         "--share=ipc",
         "--filesystem=~/Scribble Documents:create",
         "--filesystem=xdg-pictures:ro"
@@ -29,8 +30,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://codeberg.org/petsoi/scribble/archive/v1.16.2.tar.gz",
-                    "sha256": "5d18fd1735fd3f4c73b1328719f74f13b3a5fe472ff2fcd4265552fa0856be05"
+                    "url": "https://codeberg.org/petsoi/scribble/archive/v1.17.0.tar.gz",
+                    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
                 },
                 "cargo-sources.json",
                 {
