@@ -13,7 +13,6 @@
         "--env=GSK_RENDERER=gl",
         "--socket=wayland",
         "--socket=pulseaudio",
-        "--device=dri",
         "--device=all",
         "--share=ipc",
         "--filesystem=~/Scribble Documents:create",
@@ -31,7 +30,7 @@
                 {
                     "type": "archive",
                     "url": "https://codeberg.org/petsoi/scribble/archive/v1.17.0.tar.gz",
-                    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+                    "sha256": "b99bc43c8bf3ebd05951fe11a94629070816d24c9778e8c0e816be3f1b57c352"
                 },
                 "cargo-sources.json",
                 {
